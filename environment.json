@@ -1,0 +1,16 @@
+{
+	"id": "15eb4cb3-0cef-4ddb-95ab-72aef49deca3",
+	"name": "PRACTICE",
+	"values": [
+		{
+			"key": "url",
+			"value": "https://automationexercise.com/api",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-02-14T13:28:00.527Z",
+	"_postman_exported_using": "Postman/11.84.4"
+}

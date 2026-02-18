@@ -1,0 +1,1037 @@
+{
+  "info": {
+    "_postman_id": "97da068e-d5da-406e-b182-8ed39bff9d55",
+    "name": "API test practice",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51185095",
+    "_collection_link": "https://go.postman.co/collection/51185095-97da068e-d5da-406e-b182-8ed39bff9d55?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get All Products List",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"olivier@mail.com\",\r\n  \"password\": \"bestPassw0rd\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/productsList",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "productsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post All Products List",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "pm.test(\"Response Code is 405\", function () {\r",
+              "    pm.expect(responseCode).to.equal(405);\r",
+              "});\r",
+              "\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"olivier@mail.com\",\r\n  \"password\": \"bestPassw0rd\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/productsList",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "productsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Brands List",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"olivier@mail.com\",\r\n  \"password\": \"bestPassw0rd\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/brandsList",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "brandsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Put All Brands List",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "pm.test(\"Response Code is 405\", function () {\r",
+              "    pm.expect(responseCode).to.equal(405);\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/brandsList",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "brandsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST To Search Product",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});\r",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "search_product",
+              "value": "tshirt",
+              "type": "text",
+              "uuid": "5bde5840-fb9a-4bc7-88be-d9317d3448ba"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/searchProduct",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST To Search Product without search_product parameter",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "var message = pm.response.json().message;\r",
+              "pm.test(\"Response Code is 400\", function () {\r",
+              "    pm.expect(responseCode).to.eql(400);\r",
+              "});\r",
+              "pm.test(\"Message contains 'search_product parameter is'\", function () {\r",
+              "    pm.expect(message).to.include(\"search_product parameter is missing\");\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "{{url}}/searchProduct",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST To Verify Login with invalid details",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "var message = pm.response.json().message;\r",
+              "pm.test(\"Response code is 404\", function () {\r",
+              "    pm.expect(responseCode).to.eql(404);\r",
+              "});\r",
+              "pm.test(\"Message is 'User not found!'\", function () {\r",
+              "    pm.expect(message).to.eql(\"User not found!\");\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "test@test.com",
+              "type": "text",
+              "uuid": "249d8577-6bd4-460a-8709-f3333105eb8e"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "fe48349b-474f-4f33-ab04-49cc47ecc501"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/verifyLogin",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST To Verify Login without email parameter",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "var message = pm.response.json().message;\r",
+              "pm.test(\"response code is 400\", function () { \r",
+              "    pm.expect(responseCode).to.eql(400);\r",
+              "});\r",
+              "pm.test(\"response message is 'Bad request, email or password parameter...'\", function () {\r",
+              "    pm.expect(message).to.eql(\"Bad request, email or password parameter is missing in POST request.\");\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "fe48349b-474f-4f33-ab04-49cc47ecc501"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/verifyLogin",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE To Verify Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "pm.test(\"Response Code is 405\", function () {\r",
+              "    pm.expect(responseCode).to.equal(405);\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": []
+        },
+        "url": {
+          "raw": "{{url}}/verifyLogin",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST To Create/Register User Account",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "var message = pm.response.json().message;\r",
+              "pm.test(\"Response Code is 201\", function () {\r",
+              "    pm.expect(responseCode).to.eql(201);\r",
+              "});\r",
+              "pm.test(\"Message is 'User created!'\", function () {\r",
+              "    pm.expect(message).to.eql(\"User created!\");\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "testeur",
+              "type": "text",
+              "uuid": "249d8577-6bd4-460a-8709-f3333105eb8e"
+            },
+            {
+              "key": "email",
+              "value": "test@test.ma",
+              "type": "text",
+              "uuid": "fe48349b-474f-4f33-ab04-49cc47ecc501"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "73c01069-704f-4c06-89f2-76ce487eb1bc"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "c49630ad-75ea-4f2e-8243-dfbcf9449069"
+            },
+            {
+              "key": "birth_date",
+              "value": "14",
+              "type": "text",
+              "uuid": "12a20a1a-c236-411d-926f-6fdef72c0f55"
+            },
+            {
+              "key": "birth_month",
+              "value": "12",
+              "type": "text",
+              "uuid": "8152605d-5664-4e36-8df4-5bf510264dbd"
+            },
+            {
+              "key": "birth_year",
+              "value": "2002",
+              "type": "text",
+              "uuid": "d54d005e-c294-4739-b142-6aec2dffc240"
+            },
+            {
+              "key": "firstname",
+              "value": "testN",
+              "type": "text",
+              "uuid": "27a6364d-20f7-43e3-a327-39dfde30a1b9"
+            },
+            {
+              "key": "lastname",
+              "value": "testZ",
+              "type": "text",
+              "uuid": "1a068fc3-4fdd-4d40-8aab-3d91bbabacda"
+            },
+            {
+              "key": "company",
+              "value": "testsup",
+              "type": "text",
+              "uuid": "013201cf-3685-4f7d-8ff0-264beea39263"
+            },
+            {
+              "key": "address1",
+              "value": "test rabat",
+              "type": "text",
+              "uuid": "af7446e6-e848-462a-8872-5204316d2462"
+            },
+            {
+              "key": "address2",
+              "value": "test agadir",
+              "type": "text",
+              "uuid": "2afaa346-670d-4855-94de-9083a587404e"
+            },
+            {
+              "key": "country",
+              "value": "test morocco",
+              "type": "text",
+              "uuid": "20a6e228-9a97-4db9-ad84-fe6a3150eeb2"
+            },
+            {
+              "key": "zipcode",
+              "value": "10000",
+              "type": "text",
+              "uuid": "45b70d83-5dd1-443e-ab49-d98c9672dff8"
+            },
+            {
+              "key": "state",
+              "value": "Rabat sale keni",
+              "type": "text",
+              "uuid": "38d9b8d8-8c4a-40a3-9dcd-d5257943670e"
+            },
+            {
+              "key": "city",
+              "value": "Rabat",
+              "type": "text",
+              "uuid": "a1b4189f-12df-463f-b842-be753e53a711"
+            },
+            {
+              "key": "mobile_number",
+              "value": "0606060606",
+              "type": "text",
+              "uuid": "f09cca6b-d00b-488a-8ed6-ed8767c1e099"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/createAccount",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST To Verify Login with valid details",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "var message = pm.response.json().message;\r",
+              "pm.test(\"Response Code is 200\", function () {\r",
+              "    pm.expect(responseCode).to.eql(200);\r",
+              "});\r",
+              "pm.test(\"Message is 'User exists!'\", function () {\r",
+              "    pm.expect(message).to.eql(\"User exists!\");\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "test@test.ma",
+              "type": "text",
+              "uuid": "ee02c7d7-8fcb-4d61-9d6c-06037dbb285a"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "04e273be-9e15-4e75-929e-b11b2e1746d2"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/verifyLogin",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT METHOD To Update User Account",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "var message = pm.response.json().message;\r",
+              "pm.test(\"Response Code is 200\", function () {\r",
+              "    pm.expect(responseCode).to.eql(200);\r",
+              "});\r",
+              "pm.test(\"Message is 'User updated!'\", function () {\r",
+              "    pm.expect(message).to.eql(\"User updated!\");\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Hassan",
+              "type": "text",
+              "uuid": "249d8577-6bd4-460a-8709-f3333105eb8e"
+            },
+            {
+              "key": "email",
+              "value": "test@test.ma",
+              "type": "text",
+              "uuid": "fe48349b-474f-4f33-ab04-49cc47ecc501"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "73c01069-704f-4c06-89f2-76ce487eb1bc"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "c49630ad-75ea-4f2e-8243-dfbcf9449069"
+            },
+            {
+              "key": "birth_date",
+              "value": "14",
+              "type": "text",
+              "uuid": "12a20a1a-c236-411d-926f-6fdef72c0f55"
+            },
+            {
+              "key": "birth_month",
+              "value": "12",
+              "type": "text",
+              "uuid": "8152605d-5664-4e36-8df4-5bf510264dbd"
+            },
+            {
+              "key": "birth_year",
+              "value": "2002",
+              "type": "text",
+              "uuid": "d54d005e-c294-4739-b142-6aec2dffc240"
+            },
+            {
+              "key": "firstname",
+              "value": "testN",
+              "type": "text",
+              "uuid": "27a6364d-20f7-43e3-a327-39dfde30a1b9"
+            },
+            {
+              "key": "lastname",
+              "value": "testZ",
+              "type": "text",
+              "uuid": "1a068fc3-4fdd-4d40-8aab-3d91bbabacda"
+            },
+            {
+              "key": "company",
+              "value": "testsup",
+              "type": "text",
+              "uuid": "013201cf-3685-4f7d-8ff0-264beea39263"
+            },
+            {
+              "key": "address1",
+              "value": "test rabat",
+              "type": "text",
+              "uuid": "af7446e6-e848-462a-8872-5204316d2462"
+            },
+            {
+              "key": "address2",
+              "value": "test agadir",
+              "type": "text",
+              "uuid": "2afaa346-670d-4855-94de-9083a587404e"
+            },
+            {
+              "key": "country",
+              "value": "test morocco",
+              "type": "text",
+              "uuid": "20a6e228-9a97-4db9-ad84-fe6a3150eeb2"
+            },
+            {
+              "key": "zipcode",
+              "value": "10000",
+              "type": "text",
+              "uuid": "45b70d83-5dd1-443e-ab49-d98c9672dff8"
+            },
+            {
+              "key": "state",
+              "value": "Rabat sale keni",
+              "type": "text",
+              "uuid": "38d9b8d8-8c4a-40a3-9dcd-d5257943670e"
+            },
+            {
+              "key": "city",
+              "value": "Rabat",
+              "type": "text",
+              "uuid": "a1b4189f-12df-463f-b842-be753e53a711"
+            },
+            {
+              "key": "mobile_number",
+              "value": "0606060606",
+              "type": "text",
+              "uuid": "f09cca6b-d00b-488a-8ed6-ed8767c1e099"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/updateAccount",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "updateAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET user account detail by email",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var response = pm.response.json();\r",
+              "var email = \"test@test.ma\";\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.expect(response.responseCode).to.eql(200);\r",
+              "});\r",
+              "pm.test(\"User email is correct\", function () {\r",
+              "    pm.expect(response.user.email).to.eql(email);\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9saXZpZXJAbWFpbC5jb20iLCJpYXQiOjE3NzA5OTU0ODcsImV4cCI6MTc3MDk5OTA4Nywic3ViIjoiMSJ9.9pwWXakA47gpL8ZPw6Mx_aAFPnoCsiOBfoDD2TPKahw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "test@test.ma",
+              "type": "text",
+              "uuid": "fe48349b-474f-4f33-ab04-49cc47ecc501"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/getUserDetailByEmail?email=test@test.ma",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "getUserDetailByEmail"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "test@test.ma"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE METHOD To Delete User Account",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var responseCode = pm.response.json().responseCode;\r",
+              "var message = pm.response.json().message;\r",
+              "pm.test(\"Response Code is 200\", function () {\r",
+              "    pm.expect(responseCode).to.eql(200);\r",
+              "});\r",
+              "pm.test(\"Message is 'Account deleted!'\", function () {\r",
+              "    pm.expect(message).to.eql(\"Account deleted!\");\r",
+              "});\r",
+              "pm.test(\"Status code is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "test@test.ma",
+              "type": "text",
+              "uuid": "b18c5389-e133-49cf-9ddb-5ae749e58c9b"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "30bf4660-459d-4a64-a36a-c0a48a27e57c"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/deleteAccount?email=test@test.ma&password=123456",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "deleteAccount"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "test@test.ma"
+            },
+            {
+              "key": "password",
+              "value": "123456"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
